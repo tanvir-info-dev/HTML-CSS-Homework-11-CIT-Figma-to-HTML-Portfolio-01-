@@ -4,3 +4,121 @@
     box-sizing: border-box;
     font-family: "Open Sans", sans-serif;
 }
+:root{
+    --primary-color: #FD6E0A;
+    --dark-color: #181818;
+    --dark-gray-color: #474747;
+    --gray-color: #757575;
+    --soft-bg-color: #FFF8F3;
+
+    --spacing-sm: 18px;
+    --spacing-m: 30px;
+    --spacing-m2: 36px;
+    --spacing-lg: 50px;
+
+}
+.container{
+    max-width: 1140px;
+    margin: 0 auto;
+}
+.btn_1,
+.btn_2{
+    padding: var(--spacing-sm) var(--spacing-m2);
+    border-radius: 5px;
+}
+.btn_1 a,
+.btn_2 a{
+    font-size: 20px;
+    line-height: 27px;
+    font-weight: 700;
+    text-decoration: none;
+}
+.btn_1 a i,
+.btn_2 a i{
+    margin-right: 10px;
+}
+.btn_1{
+    background-color: var(--primary-color);
+}
+.btn_1 a{
+    color: white;
+}
+.btn_2{
+    background-color: transparent;
+    border: 1px solid var(--primary-color);
+}
+.btn_2 a{
+    color: var(--primary-color);
+}
+
+/* ================ Header and Banner ================ */
+
+.banner_container{
+    padding-top: var(--spacing-lg);
+    background-color: var(--soft-bg-color);
+    position: relative;
+    height: 838px;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav .menu ul{
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+}
+.menu ul li{
+    list-style: none;
+}
+.menu ul li:nth-child(-n+2) a{
+    text-decoration: none;
+    color: var(--dark-gray-color);
+}
+.banner_content_wrapper{
+    margin-top: 185px;
+}
+.banner_content{
+    max-width: 585px;
+}
+.banner_content h3{
+    font-size: 45px;
+    line-height: 61px;
+    font-weight: 600;
+    color: var(--dark-gray-color);
+}
+.banner_content h1{
+    font-size: 85px;
+    line-height: 116px;
+    font-weight: 700;
+    color: var(--dark-color);
+    margin: 5px 0px var(--spacing-sm) 0px;
+}
+.banner_content p{
+    font-size: 18px;
+    line-height: 30px;
+    font-weight: 400;
+    color: var(--gray-color);
+}
+.banner_content .btn_wrapper{
+    margin-top: var(--spacing-m);
+    display: flex;
+    gap: var(--spacing-m);
+}
+.banner_img{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+.banner_container .verticle_text{
+    position: absolute;
+    left: -17%;
+    top: 50%;
+    transform: translateY(-50%) rotate(-90deg);
+    font-size: 100px;
+    line-height: 136px;
+    font-weight: 700;
+    letter-spacing: 33%;
+    color: rgba(24, 24, 24, 15%);
+}
